@@ -1,0 +1,198 @@
+<resources>
+    <string name="app_name">BlueClean</string>
+    <string name="accessibility_service_label">BlueClean (Auto Clean)</string>
+    <string name="accessibility_service_description">Allows BlueClean to automatically tap \"Clear cache\" or close open recent windows when you tap the broom or Free RAM.</string>
+
+    <string name="action_refresh">Refresh</string>
+    <string name="action_donate">Donate</string>
+    <string name="action_clear_fab_desc">Clear cache for the selected category</string>
+    <string name="action_free_ram">Free RAM</string>
+    <string name="action_activate_permission">Enable</string>
+    <string name="action_dismiss">Got it</string>
+
+    <string name="status_scanning">Scanning apps…</string>
+    <string name="status_cleaning">Clearing caches…</string>
+    <string name="status_cleaning_progress_format">Cleaning %1$d of %2$d: %3$s</string>
+    <string name="status_stopping_ram">Closing open windows…</string>
+    <string name="status_closing_recents">Closing open windows…</string>
+    <string name="status_stopping_ram_progress_format">Closing %1$d of %2$d: %3$s</string>
+
+    <string name="permission_accessibility_title">Accessibility service</string>
+    <string name="permission_accessibility_desc">This is the only permission required to tap \"Clear cache\" and close open recent windows.</string>
+    <string name="permission_granted_badge">Active</string>
+
+    <string name="permissions_dialog_title">Permission required</string>
+    <string name="permissions_dialog_body">To clear caches and close open windows automatically, BlueClean only needs you to enable the accessibility service:</string>
+
+    <string name="result_title_success">Cleanup complete!</string>
+    <string name="result_title_none">Cleanup finished</string>
+    <string name="result_approx_freed_format">Approximately %1$s freed</string>
+    <string name="result_approx_cleaned_only">Selected caches were cleared</string>
+    <string name="result_free_before_label">Free before</string>
+    <string name="result_free_after_label">Free after</string>
+    <string name="result_cleaned_label">Cleaned</string>
+
+    <plurals name="result_apps_cleaned_plural">
+        <item quantity="one">%1$d app</item>
+        <item quantity="other">%1$d apps</item>
+    </plurals>
+
+    <plurals name="selected_apps_count_plural">
+        <item quantity="one">%1$d app in this category</item>
+        <item quantity="other">%1$d apps in this category</item>
+    </plurals>
+
+    <string name="apps_title_format">Apps (%1$d)</string>
+    <string name="free_storage_format">Free space: %1$s</string>
+    <string name="ram_label">Free RAM</string>
+    <string name="ram_summary_format">%1$s / %2$s</string>
+    <string name="app_badge_downloaded">Downloaded</string>
+    <string name="app_badge_system">System</string>
+    <string name="empty_apps_title">No apps to display</string>
+    <string name="empty_apps_hint">Try switching categories or refreshing the list.</string>
+
+    <string name="filter_downloaded">Downloaded</string>
+    <string name="filter_system_minor">System</string>
+    <string name="filter_all">All</string>
+
+    <string name="ram_dialog_closing_title">Closing open windows…</string>
+    <string name="ram_dialog_done_title">Windows closed!</string>
+    <string name="ram_dialog_done_none_title">Windows ready</string>
+    <string name="ram_dialog_progress_format">Closing %1$d of %2$d windows…</string>
+    <string name="ram_dialog_freed_format">Approximately %1$s of RAM freed</string>
+    <string name="ram_dialog_stopped_only">Open windows were closed (except BlueClean)</string>
+    <string name="ram_dialog_none_active">There were no other open windows to close</string>
+    <string name="ram_dialog_before_label">RAM before</string>
+    <string name="ram_dialog_after_label">RAM after</string>
+    <string name="ram_dialog_stopped_label">Closed</string>
+    <string name="ram_status_pending">Waiting</string>
+    <string name="ram_status_closing">Closing…</string>
+    <string name="ram_status_window_closed">Window closed</string>
+    <string name="ram_status_stopped">Closed</string>
+    <string name="ram_status_inactive">Already inactive</string>
+
+    <string name="donate_dialog_title">Support with Mercado Pago</string>
+    <string name="donate_dialog_subtitle">If BlueClean helped you free up space, you can support it with a transfer:</string>
+    <string name="donate_method_value">Mercado Pago</string>
+    <string name="donate_alias_label">Alias</string>
+    <string name="donate_alias_value">juanpalo78</string>
+    <string name="donate_copy_alias">Copy alias</string>
+    <string name="donate_alias_copied">Alias copied!</string>
+
+    <string name="welcome_badge">Smart cache cleaning</string>
+    <string name="welcome_subtitle">Reclaim real storage from your favorite games and apps quickly and safely.</string>
+    <string name="welcome_feature_user_title">Choose what to clean</string>
+    <string name="welcome_feature_user_desc">Filter between downloaded apps or secondary system apps.</string>
+    <string name="welcome_feature_real_title">Real cleanup in one tap</string>
+    <string name="welcome_feature_real_desc">Tap the broom below to clear cache across apps in the selected category.</string>
+    <string name="welcome_feature_stats_title">Only one permission needed</string>
+    <string name="welcome_feature_stats_desc">Uses only the accessibility service to tap \"Clear cache\" for you.</string>
+    <string name="welcome_cta">Get started</string>
+
+    <string name="reminder_channel_name">Cleanup reminder</string>
+    <string name="reminder_channel_desc">Reminds you every 5 days when it is a good time to clear app caches.</string>
+    <string name="notification_reminder_title">Time to clear your cache!</string>
+    <string name="notification_reminder_body">It has been 5 days since your last cleanup. Clear app caches easily with BlueClean.</string>
+    <string name="reminder_banner_title">5 days since your last cache cleanup</string>
+    <string name="reminder_banner_body">Clearing app cache regularly helps keep storage free.</string>
+    <string name="reminder_banner_action_clean">Clean now</string>
+    <string name="reminder_banner_action_later">Later</string>
+
+    <string name="functions_action_desc">See what BlueClean does</string>
+    <string name="functions_section_title">What does BlueClean do on your phone?</string>
+    <string name="functions_section_subtitle">Tap to understand each feature on your device</string>
+    <string name="functions_dialog_title">What does each feature do?</string>
+    <string name="functions_dialog_subtitle">Here is everything BlueClean does on your phone:</string>
+    <string name="func_cache_title">Cache cleanup (Broom button)</string>
+    <string name="func_cache_desc">Opens app info for each app in the selected category and taps only \"Clear cache\". Frees temporary files without deleting your accounts, data, or saved games.</string>
+    <string name="func_ram_title">Free RAM (Recent windows)</string>
+    <string name="func_ram_desc">Opens your phone recents panel and closes open app windows (except BlueClean) to free memory right away.</string>
+    <string name="func_filters_title">Category filters</string>
+    <string name="func_filters_desc">Lets you choose whether to clean only downloaded apps and games, secondary system apps, or all of them.</string>
+    <string name="func_reminder_title">5-day reminder</string>
+    <string name="func_reminder_desc">Counts 5 days from your last cleanup and sends a notification reminder so you do not forget to reclaim space.</string>
+    <string name="func_privacy_title">Single safe permission</string>
+    <string name="func_privacy_desc">Uses only the Accessibility Service to tap \"Clear cache\" and close windows for you. It never taps \"Clear storage\" or reads personal files.</string>
+    <string name="func_duplicates_title">Duplicate photos and videos</string>
+    <string name="func_duplicates_desc">Scans your gallery with your permission, finds identical copies, and deletes only duplicates while keeping every original file safe.</string>
+
+    <string name="duplicates_entry_title">Duplicate photos &amp; videos</string>
+    <string name="duplicates_entry_subtitle">Find repeated copies and keep only the original</string>
+    <string name="duplicates_entry_action">Scan</string>
+
+    <string name="duplicates_screen_title">Duplicate photos &amp; videos</string>
+    <string name="duplicates_back_desc">Back</string>
+    <string name="duplicates_permission_title">Access to photos and videos</string>
+    <string name="duplicates_permission_body">To detect duplicate images and videos on your device, BlueClean needs permission to read your gallery. Original files are never deleted.</string>
+    <string name="duplicates_permission_cta">Allow access</string>
+    <string name="duplicates_partial_access_title">Partial access active</string>
+    <string name="duplicates_partial_access_body">You only selected a few items. You can grant full gallery access or pick more files.</string>
+    <string name="duplicates_choose_more">Choose more</string>
+
+    <string name="duplicates_scanning">Scanning photos and videos…</string>
+    <string name="duplicates_scan_hint">Comparing file size and exact content to protect your originals.</string>
+    <string name="duplicates_empty_title">No duplicates found!</string>
+    <string name="duplicates_empty_body">Scanned %1$d photos and %2$d videos. Every file is unique.</string>
+    <string name="duplicates_scan_again">Scan again</string>
+
+    <string name="duplicates_filter_all">All</string>
+    <string name="duplicates_filter_images">Images</string>
+    <string name="duplicates_filter_videos">Videos</string>
+
+    <string name="duplicates_summary_recoverable_format">%1$s recoverable</string>
+    <string name="duplicates_summary_counts_format">%1$d duplicates in %2$d groups · %3$d protected originals</string>
+    <string name="duplicates_select_all">Select all</string>
+    <string name="duplicates_deselect_all">Deselect</string>
+
+    <string name="duplicates_original_badge">Original · Kept</string>
+    <string name="duplicates_copy_badge">Duplicate</string>
+    <string name="duplicates_group_copies_format">%1$d identical copies · %2$s each</string>
+    <string name="duplicates_video_label">Video</string>
+    <string name="duplicates_photo_label">Image</string>
+
+    <string name="duplicates_delete_cta_format">Delete %1$d duplicates (%2$s)</string>
+    <string name="duplicates_delete_none_selected">Select at least one duplicate</string>
+    <string name="duplicates_delete_confirm_title">Delete duplicates?</string>
+    <string name="duplicates_delete_confirm_body">%1$d duplicate files (%2$s) will be deleted. Original files will remain intact in your gallery.</string>
+    <string name="duplicates_delete_confirm_action">Delete</string>
+    <string name="duplicates_delete_cancel_action">Cancel</string>
+    <string name="duplicates_delete_success_format">Deleted %1$d duplicates (%2$s). Originals remain intact.</string>
+    <string name="duplicates_delete_canceled">No files were deleted.</string>
+
+    <string name="nav_tab_clean">Clean</string>
+    <string name="nav_tab_duplicates">Duplicates</string>
+    <string name="nav_tab_functions">Features</string>
+    <string name="functions_page_title">Features</string>
+    <string name="functions_donate_card_desc">Did BlueClean help you? You can support via Mercado Pago in one tap.</string>
+
+    <string name="functions_subtab_about">What it does</string>
+    <string name="functions_subtab_settings">Settings</string>
+    <string name="functions_subtab_virustotal">VirusTotal</string>
+
+    <string name="settings_black_theme_title">Black theme</string>
+    <string name="settings_black_theme_desc">Enables a pure black background ideal for OLED screens and lower brightness at night.</string>
+    <string name="settings_language_title">Language</string>
+    <string name="settings_language_desc">Switch the entire app language between Spanish and English.</string>
+    <string name="settings_language_es">Español</string>
+    <string name="settings_language_en">English</string>
+
+    <string name="apk_share_card_title">Duplicate &amp; share APK</string>
+    <string name="apk_share_card_desc">Creates a copy of the installed APK so you can share it via WhatsApp, Telegram, or save it to your device for scanning.</string>
+    <string name="apk_share_action">Share APK</string>
+    <string name="apk_save_copy_action">Save copy</string>
+    <string name="apk_share_chooser_title">Share copy of BlueClean APK</string>
+    <string name="apk_export_success">APK copy saved successfully.</string>
+    <string name="apk_export_error">Could not duplicate the installed APK.</string>
+
+    <string name="virustotal_card_title">Check APK on VirusTotal</string>
+    <string name="virustotal_card_desc">For newly built APKs, SHA-256 lookup may report that the file does not exist yet. Save a copy of the APK or upload it directly to VirusTotal to scan it.</string>
+    <string name="virustotal_upload_hint">Tip: Tap \"Save copy\" above, then pick that file in \"Upload &amp; scan on VirusTotal\".</string>
+    <string name="virustotal_sha_label">APK SHA-256</string>
+    <string name="virustotal_sha_computing">Computing SHA-256…</string>
+    <string name="virustotal_sha_unavailable">Unavailable in this environment</string>
+    <string name="virustotal_copy_sha">Copy SHA-256</string>
+    <string name="virustotal_sha_copied">SHA-256 copied!</string>
+    <string name="virustotal_scan_upload_action">Upload &amp; scan on VirusTotal</string>
+    <string name="virustotal_lookup_action">Search SHA-256 hash</string>
+    <string name="virustotal_open_action">Open in VirusTotal</string>
+</resources>

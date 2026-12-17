@@ -1,0 +1,198 @@
+<resources>
+    <string name="app_name">BlueClean</string>
+    <string name="accessibility_service_label">BlueClean (Limpieza automática)</string>
+    <string name="accessibility_service_description">Permite a BlueClean pulsar automáticamente «Borrar caché» o cerrar las ventanas recientes abiertas cuando usás la escoba o Liberar RAM.</string>
+
+    <string name="action_refresh">Actualizar</string>
+    <string name="action_donate">Donar</string>
+    <string name="action_clear_fab_desc">Limpiar caché de la categoría seleccionada</string>
+    <string name="action_free_ram">Liberar RAM</string>
+    <string name="action_activate_permission">Activar</string>
+    <string name="action_dismiss">Entendido</string>
+
+    <string name="status_scanning">Leyendo aplicaciones…</string>
+    <string name="status_cleaning">Limpiando cachés…</string>
+    <string name="status_cleaning_progress_format">Limpiando %1$d de %2$d: %3$s</string>
+    <string name="status_stopping_ram">Cerrando ventanas abiertas…</string>
+    <string name="status_closing_recents">Cerrando ventanas abiertas…</string>
+    <string name="status_stopping_ram_progress_format">Cerrando %1$d de %2$d: %3$s</string>
+
+    <string name="permission_accessibility_title">Servicio de accesibilidad</string>
+    <string name="permission_accessibility_desc">Es el único permiso necesario para pulsar «Borrar caché» y cerrar las ventanas recientes abiertas.</string>
+    <string name="permission_granted_badge">Activo</string>
+
+    <string name="permissions_dialog_title">Permiso necesario</string>
+    <string name="permissions_dialog_body">Para limpiar cachés y cerrar las ventanas abiertas automáticamente, BlueClean solo necesita que actives el servicio de accesibilidad:</string>
+
+    <string name="result_title_success">¡Limpieza completada!</string>
+    <string name="result_title_none">Limpieza finalizada</string>
+    <string name="result_approx_freed_format">Se borró aproximadamente %1$s</string>
+    <string name="result_approx_cleaned_only">Se limpiaron las cachés seleccionadas</string>
+    <string name="result_free_before_label">Libre antes</string>
+    <string name="result_free_after_label">Libre después</string>
+    <string name="result_cleaned_label">Limpiadas</string>
+
+    <plurals name="result_apps_cleaned_plural">
+        <item quantity="one">%1$d app</item>
+        <item quantity="other">%1$d apps</item>
+    </plurals>
+
+    <plurals name="selected_apps_count_plural">
+        <item quantity="one">%1$d aplicación en esta categoría</item>
+        <item quantity="other">%1$d aplicaciones en esta categoría</item>
+    </plurals>
+
+    <string name="apps_title_format">Aplicaciones (%1$d)</string>
+    <string name="free_storage_format">Espacio libre: %1$s</string>
+    <string name="ram_label">RAM libre</string>
+    <string name="ram_summary_format">%1$s / %2$s</string>
+    <string name="app_badge_downloaded">Descargada</string>
+    <string name="app_badge_system">Sistema</string>
+    <string name="empty_apps_title">No hay aplicaciones para mostrar</string>
+    <string name="empty_apps_hint">Probá cambiando de categoría o actualizando la lista.</string>
+
+    <string name="filter_downloaded">Descargadas</string>
+    <string name="filter_system_minor">Sistema</string>
+    <string name="filter_all">Todas</string>
+
+    <string name="ram_dialog_closing_title">Cerrando ventanas abiertas…</string>
+    <string name="ram_dialog_done_title">¡Ventanas cerradas!</string>
+    <string name="ram_dialog_done_none_title">Ventanas listas</string>
+    <string name="ram_dialog_progress_format">Cerrando %1$d de %2$d ventanas…</string>
+    <string name="ram_dialog_freed_format">Se liberó aproximadamente %1$s de RAM</string>
+    <string name="ram_dialog_stopped_only">Se cerraron las ventanas abiertas (excepto BlueClean)</string>
+    <string name="ram_dialog_none_active">No había otras ventanas abiertas para cerrar</string>
+    <string name="ram_dialog_before_label">RAM antes</string>
+    <string name="ram_dialog_after_label">RAM después</string>
+    <string name="ram_dialog_stopped_label">Cerradas</string>
+    <string name="ram_status_pending">En espera</string>
+    <string name="ram_status_closing">Cerrando…</string>
+    <string name="ram_status_window_closed">Ventana cerrada</string>
+    <string name="ram_status_stopped">Cerrada</string>
+    <string name="ram_status_inactive">Ya inactiva</string>
+
+    <string name="donate_dialog_title">Apoyar con Mercado Pago</string>
+    <string name="donate_dialog_subtitle">Si BlueClean te ayudó a liberar espacio, podés colaborar con una transferencia:</string>
+    <string name="donate_method_value">Mercado Pago</string>
+    <string name="donate_alias_label">Alias</string>
+    <string name="donate_alias_value">juanpalo78</string>
+    <string name="donate_copy_alias">Copiar alias</string>
+    <string name="donate_alias_copied">¡Alias copiado!</string>
+
+    <string name="welcome_badge">Limpieza inteligente de caché</string>
+    <string name="welcome_subtitle">Recuperá espacio real en tus juegos y aplicaciones favoritas de forma simple y segura.</string>
+    <string name="welcome_feature_user_title">Elegí qué limpiar</string>
+    <string name="welcome_feature_user_desc">Filtrá entre tus apps descargadas o aplicaciones secundarias del sistema.</string>
+    <string name="welcome_feature_real_title">Limpieza real con un toque</string>
+    <string name="welcome_feature_real_desc">Tocá la escoba abajo para limpiar la caché de las apps de la categoría elegida.</string>
+    <string name="welcome_feature_stats_title">Un solo permiso necesario</string>
+    <string name="welcome_feature_stats_desc">Solo utiliza el servicio de accesibilidad para pulsar «Borrar caché» por vos.</string>
+    <string name="welcome_cta">Comenzar</string>
+
+    <string name="reminder_channel_name">Recordatorio de limpieza</string>
+    <string name="reminder_channel_desc">Te avisa cada 5 días si conviene limpiar la caché de tus aplicaciones.</string>
+    <string name="notification_reminder_title">¡Hora de limpiar la caché!</string>
+    <string name="notification_reminder_body">Pasaron 5 días desde tu última limpieza. Podés limpiar la caché de tus aplicaciones con BlueClean.</string>
+    <string name="reminder_banner_title">Pasaron 5 días sin limpiar la caché</string>
+    <string name="reminder_banner_body">Limpiar la caché de tus aplicaciones ayuda a mantener espacio libre.</string>
+    <string name="reminder_banner_action_clean">Limpiar ahora</string>
+    <string name="reminder_banner_action_later">Después</string>
+
+    <string name="functions_action_desc">Ver qué hace BlueClean</string>
+    <string name="functions_section_title">¿Qué hace BlueClean en tu celu?</string>
+    <string name="functions_section_subtitle">Tocá para entender cada función dentro del teléfono</string>
+    <string name="functions_dialog_title">¿Qué hace cada función?</string>
+    <string name="functions_dialog_subtitle">Esto es lo que BlueClean realiza dentro de tu celular:</string>
+    <string name="func_cache_title">Limpieza de caché (Botón de escoba)</string>
+    <string name="func_cache_desc">Abre la información de cada app de la categoría elegida y toca únicamente «Borrar caché». Libera archivos temporales sin borrar tus datos, cuentas ni partidas.</string>
+    <string name="func_ram_title">Liberar RAM (Ventanas recientes)</string>
+    <string name="func_ram_desc">Abre el panel de ventanas abiertas del celular y las cierra todas (excepto BlueClean) para liberar memoria al instante.</string>
+    <string name="func_filters_title">Filtros por categoría</string>
+    <string name="func_filters_desc">Te deja elegir si limpiar solo tus apps y juegos descargados, las apps secundarias del sistema o todas juntas.</string>
+    <string name="func_reminder_title">Recordatorio cada 5 días</string>
+    <string name="func_reminder_desc">Cuenta 5 días desde tu última limpieza y te avisa con una notificación para que no te olvides de liberar espacio.</string>
+    <string name="func_privacy_title">Permiso único y seguro</string>
+    <string name="func_privacy_desc">Solo usa el Servicio de Accesibilidad para pulsar «Borrar caché» y cerrar ventanas por vos. Nunca borra «Datos» ni lee tus archivos personales.</string>
+    <string name="func_duplicates_title">Fotos y videos duplicados</string>
+    <string name="func_duplicates_desc">Analiza tu galería con tu permiso, detecta copias idénticas y borra solo las duplicadas dejando intacto cada archivo original.</string>
+
+    <string name="duplicates_entry_title">Fotos y videos duplicados</string>
+    <string name="duplicates_entry_subtitle">Detectá copias repetidas y conservá solo el original</string>
+    <string name="duplicates_entry_action">Revisar</string>
+
+    <string name="duplicates_screen_title">Fotos y videos duplicados</string>
+    <string name="duplicates_back_desc">Volver</string>
+    <string name="duplicates_permission_title">Acceso a fotos y videos</string>
+    <string name="duplicates_permission_body">Para detectar imágenes y videos duplicados en tu dispositivo, BlueClean necesita permiso para leer tu galería. Los archivos originales nunca se eliminan.</string>
+    <string name="duplicates_permission_cta">Permitir acceso</string>
+    <string name="duplicates_partial_access_title">Acceso parcial activo</string>
+    <string name="duplicates_partial_access_body">Solo seleccionaste algunos elementos. Podés habilitar toda la galería o elegir más archivos.</string>
+    <string name="duplicates_choose_more">Elegir más</string>
+
+    <string name="duplicates_scanning">Analizando fotos y videos…</string>
+    <string name="duplicates_scan_hint">Comparando tamaño y contenido exacto para proteger tus originales.</string>
+    <string name="duplicates_empty_title">¡Sin duplicados encontrados!</string>
+    <string name="duplicates_empty_body">Se analizaron %1$d fotos y %2$d videos. Todas las copias son únicas.</string>
+    <string name="duplicates_scan_again">Volver a analizar</string>
+
+    <string name="duplicates_filter_all">Todos</string>
+    <string name="duplicates_filter_images">Imágenes</string>
+    <string name="duplicates_filter_videos">Videos</string>
+
+    <string name="duplicates_summary_recoverable_format">%1$s recuperables</string>
+    <string name="duplicates_summary_counts_format">%1$d duplicados en %2$d grupos · %3$d originales protegidos</string>
+    <string name="duplicates_select_all">Seleccionar todo</string>
+    <string name="duplicates_deselect_all">Deseleccionar</string>
+
+    <string name="duplicates_original_badge">Original · Se conserva</string>
+    <string name="duplicates_copy_badge">Duplicado</string>
+    <string name="duplicates_group_copies_format">%1$d copias idénticas · %2$s c/u</string>
+    <string name="duplicates_video_label">Video</string>
+    <string name="duplicates_photo_label">Imagen</string>
+
+    <string name="duplicates_delete_cta_format">Eliminar %1$d duplicados (%2$s)</string>
+    <string name="duplicates_delete_none_selected">Seleccioná al menos un duplicado</string>
+    <string name="duplicates_delete_confirm_title">¿Eliminar duplicados?</string>
+    <string name="duplicates_delete_confirm_body">Se eliminarán %1$d archivos duplicados (%2$s). Los archivos originales permanecerán intactos en tu galería.</string>
+    <string name="duplicates_delete_confirm_action">Eliminar</string>
+    <string name="duplicates_delete_cancel_action">Cancelar</string>
+    <string name="duplicates_delete_success_format">Se eliminaron %1$d duplicados (%2$s). Los originales siguen intactos.</string>
+    <string name="duplicates_delete_canceled">No se eliminó ningún archivo.</string>
+
+    <string name="nav_tab_clean">Limpiar</string>
+    <string name="nav_tab_duplicates">Duplicados</string>
+    <string name="nav_tab_functions">Funciones</string>
+    <string name="functions_page_title">Funciones</string>
+    <string name="functions_donate_card_desc">¿Te sirvió BlueClean? Podés colaborar por Mercado Pago con un toque.</string>
+
+    <string name="functions_subtab_about">¿Qué hace?</string>
+    <string name="functions_subtab_settings">Ajustes</string>
+    <string name="functions_subtab_virustotal">VirusTotal</string>
+
+    <string name="settings_black_theme_title">Tema negro</string>
+    <string name="settings_black_theme_desc">Activa un fondo negro puro ideal para pantallas OLED y menor brillo nocturno.</string>
+    <string name="settings_language_title">Idioma</string>
+    <string name="settings_language_desc">Cambiá el idioma de toda la aplicación entre español e inglés.</string>
+    <string name="settings_language_es">Español</string>
+    <string name="settings_language_en">English</string>
+
+    <string name="apk_share_card_title">Duplicar y compartir APK</string>
+    <string name="apk_share_card_desc">Crea una copia del APK instalado para poder enviarlo por WhatsApp, Telegram o guardarlo en tu teléfono y analizarlo.</string>
+    <string name="apk_share_action">Compartir APK</string>
+    <string name="apk_save_copy_action">Guardar copia</string>
+    <string name="apk_share_chooser_title">Compartir copia de BlueClean APK</string>
+    <string name="apk_export_success">Copia del APK guardada correctamente.</string>
+    <string name="apk_export_error">No se pudo duplicar el APK instalado.</string>
+
+    <string name="virustotal_card_title">Verificar APK en VirusTotal</string>
+    <string name="virustotal_card_desc">Si el APK es nuevo, la búsqueda por SHA-256 puede decir que el archivo no existe. Guardá una copia del APK o subilo directo a VirusTotal para escanearlo.</string>
+    <string name="virustotal_upload_hint">Tip: Tocá «Guardar copia» arriba y luego seleccioná ese archivo en «Subir y escanear en VirusTotal».</string>
+    <string name="virustotal_sha_label">SHA-256 del APK</string>
+    <string name="virustotal_sha_computing">Calculando SHA-256…</string>
+    <string name="virustotal_sha_unavailable">No disponible en este entorno</string>
+    <string name="virustotal_copy_sha">Copiar SHA-256</string>
+    <string name="virustotal_sha_copied">¡SHA-256 copiado!</string>
+    <string name="virustotal_scan_upload_action">Subir y escanear en VirusTotal</string>
+    <string name="virustotal_lookup_action">Buscar huella SHA-256</string>
+    <string name="virustotal_open_action">Ver en VirusTotal</string>
+</resources>

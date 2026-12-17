@@ -1,0 +1,6 @@
+{
+  "name": "BlueClean",
+  "description": "Limpia las cachés de tus aplicaciones de usuario con un botón flotante en Material 3 y muestra cuánto espacio liberaste.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
